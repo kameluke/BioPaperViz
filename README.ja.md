@@ -4,6 +4,25 @@
 
 [English](README.md) · [スキル本体](skills/paper-viz/SKILL.md)
 
+## 作図例｜マウス脳血管からアストロサイト終足を分離し、プロテオームを解析する
+
+![マウス脳血管の単離、血管周囲アストロサイト終足の精製、3画分の比較プロテオーム解析](examples/pv-aef.png)
+
+原著のSTAR Methodsと図1〜4をもとに、BioPaperVizと画像生成AIで新たに作成した模式図です。**a** は終足が付着した血管（B0）の単離、**b** はメッシュ上に残る血管（B1）と通過液に含まれる終足の分離、**c** は質量分析で個別に比較した3画分を示します。スペクトルは説明用です。
+
+### 原著論文
+
+**[Heterogeneity of perivascular astrocyte endfeet depending on vascular regions in the mouse brain](https://doi.org/10.1016/j.isci.2023.108010)**
+
+Takeshi Kameyama, Muneaki Miyata, Hajime Shiotani, Jun Adachi, Soichiro Kakuta, Yasuo Uchiyama, Kiyohito Mizutani & Yoshimi Takai. *iScience* **26**(10), 108010 (2023).
+
+[DOI 10.1016/j.isci.2023.108010](https://doi.org/10.1016/j.isci.2023.108010) · [PubMed 37829206](https://pubmed.ncbi.nlm.nih.gov/37829206/) · [PMC10565786](https://pmc.ncbi.nlm.nih.gov/articles/PMC10565786/)
+
+### 作図を試すためのプロンプト
+
+> `$paper-viz 10.1016/j.isci.2023.108010`<br>
+> 血管の単離、終足の精製、プロテオーム解析を3段の模式図にしてください。メッシュ上に残るものと通過するものを区別し、質量分析に用いた3試料を明記してください。ラベルは英語で、フォントはHelveticaを使ってください。
+
 ## 導入方法
 
 1. [ZIPをダウンロード](https://github.com/kameluke/BioPaperViz/archive/refs/heads/main.zip)して展開します。

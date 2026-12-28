@@ -4,6 +4,25 @@
 
 [日本語ガイド](README.ja.md) · [Skill instructions](skills/paper-viz/SKILL.md)
 
+## Example · From mouse brain vessels to the astrocyte endfoot proteome
+
+![Isolation of mouse brain vessels, separation of perivascular astrocyte endfeet and proteomic analysis of three fractions](examples/pv-aef.png)
+
+This AI-assisted schematic summarizes the study’s STAR Methods and Figs. 1–4. Panel **a** shows vessels with attached endfeet (B0). In **b**, the mesh retains the stripped vessels (B1) while detached endfeet pass through for purification. Panel **c** shows the three samples analyzed separately by mass spectrometry. The spectrum is illustrative.
+
+### Original research article
+
+**[Heterogeneity of perivascular astrocyte endfeet depending on vascular regions in the mouse brain](https://doi.org/10.1016/j.isci.2023.108010)**
+
+Takeshi Kameyama, Muneaki Miyata, Hajime Shiotani, Jun Adachi, Soichiro Kakuta, Yasuo Uchiyama, Kiyohito Mizutani & Yoshimi Takai. *iScience* **26**(10), 108010 (2023).
+
+[DOI 10.1016/j.isci.2023.108010](https://doi.org/10.1016/j.isci.2023.108010) · [PubMed 37829206](https://pubmed.ncbi.nlm.nih.gov/37829206/) · [PMC10565786](https://pmc.ncbi.nlm.nih.gov/articles/PMC10565786/)
+
+### Try it
+
+> `$paper-viz 10.1016/j.isci.2023.108010`<br>
+> Draw a three-panel methods figure covering vessel isolation, endfoot purification and proteomics. Distinguish the material retained on the mesh from the flow-through. Label the three samples analyzed by mass spectrometry in English using Helvetica.
+
 ## Install
 
 BioPaperViz is a set of instructions for a skill-compatible assistant. It runs through the host's tools. No package installation or API key is required by the skill itself.
