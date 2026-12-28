@@ -1,8 +1,8 @@
 # BioPaperViz
 
-論文の DOI、PMID、PDF から、実験手順や研究結果の模式図を作るためのスキルです。呼び出し名は `$paper-viz` です。
+論文の DOI、PMID、PDF から、実験手順や研究結果の模式図を作るためのスキルです。呼び出し名は `$biopaperviz` です。
 
-[English](README.md) · [スキル本体](skills/paper-viz/SKILL.md)
+[English](README.md) · [スキル本体](skills/biopaperviz/SKILL.md)
 
 ## 作図例｜マウス脳血管からアストロサイト終足を分離し、プロテオームを解析する
 
@@ -20,18 +20,25 @@ Takeshi Kameyama, Muneaki Miyata, Hajime Shiotani, Jun Adachi, Soichiro Kakuta, 
 
 ### 作図を試すためのプロンプト
 
-> `$paper-viz 10.1016/j.isci.2023.108010`<br>
+```text
+$biopaperviz
+10.1016/j.isci.2023.108010
+MethodsをNature Reviews風に描いて。
+```
+
+作図例に近づけるには、次の指示を追加してください。
+
 > 血管の単離、終足の精製、プロテオーム解析を3段の模式図にしてください。メッシュ上に残るものと通過するものを区別し、質量分析に用いた3試料を明記してください。ラベルは英語で、フォントはHelveticaを使ってください。
 
 ## 導入方法
 
 1. [ZIPをダウンロード](https://github.com/kameluke/BioPaperViz/archive/refs/heads/main.zip)して展開します。
-2. 内容を確認し、`skills/paper-viz` フォルダを丸ごと、Codexのプロジェクト内の `.agents/skills/paper-viz` に配置します。複数のプロジェクトで使う場合は `~/.agents/skills/paper-viz` に配置します。
+2. 内容を確認し、`skills/biopaperviz` フォルダを丸ごと、Codexのプロジェクト内の `.agents/skills/biopaperviz` に配置します。複数のプロジェクトで使う場合は `~/.agents/skills/biopaperviz` に配置します。
 3. 新しいチャットでスキルを呼び出します。スキル登録が使えない場合は、`SKILL.md` を会話に添付し、その手順に従うよう依頼できます。
 
 ## 使い方
 
-`$paper-viz` に続けて論文の識別子または添付資料、想定読者、図の種類、伝えたい内容、ラベルの言語、出力形式を指定してください。
+`$biopaperviz` に続けて論文の識別子または添付資料、想定読者、図の種類、伝えたい内容、ラベルの言語、出力形式を指定してください。
 
 ## 出力と確認
 

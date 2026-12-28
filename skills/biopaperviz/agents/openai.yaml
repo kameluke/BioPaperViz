@@ -1,0 +1,4 @@
+interface:
+  display_name: "BioPaperViz"
+  short_description: "Turn biomedical papers into evidence-checked graphical abstracts"
+  default_prompt: "Use $biopaperviz to create a Helvetica-labelled scientific figure from this DOI or PDF and check it against the paper."

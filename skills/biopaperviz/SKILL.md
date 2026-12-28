@@ -1,6 +1,6 @@
 ---
-name: paper-viz
-description: Use BioPaperViz for methods figures, graphical protocols and visual explanations of experiments. Create or revise life-science graphical abstracts, mechanism illustrations and visual summaries from a DOI, PMID, article URL, PDF or manuscript. Use for paper-viz, 論文の模式図, グラフィカルアブストラクト and scientific illustration requests. Check anatomy, evidence and labels against the paper. For quantitative plots use the underlying data and plotting tools.
+name: biopaperviz
+description: Use BioPaperViz for methods figures, graphical protocols and visual explanations of experiments. Create or revise life-science graphical abstracts, mechanism illustrations and visual summaries from a DOI, PMID, article URL, PDF or manuscript. Use for biopaperviz, 論文の模式図, グラフィカルアブストラクト and scientific illustration requests. Check anatomy, evidence and labels against the paper. For quantitative plots use the underlying data and plotting tools.
 ---
 
 # BioPaperViz

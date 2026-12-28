@@ -1,8 +1,8 @@
 # BioPaperViz
 
-**Turn a paper into a biological illustration you can check and edit.** Give `$paper-viz` a DOI, PMID or manuscript and specify the question or experiment you want to show.
+**Turn a paper into a biological illustration you can check and edit.** Give `$biopaperviz` a DOI, PMID or manuscript and specify the question or experiment you want to show.
 
-[日本語ガイド](README.ja.md) · [Skill instructions](skills/paper-viz/SKILL.md)
+[日本語ガイド](README.ja.md) · [Skill instructions](skills/biopaperviz/SKILL.md)
 
 ## Example · From mouse brain vessels to the astrocyte endfoot proteome
 
@@ -20,7 +20,14 @@ Takeshi Kameyama, Muneaki Miyata, Hajime Shiotani, Jun Adachi, Soichiro Kakuta, 
 
 ### Try it
 
-> `$paper-viz 10.1016/j.isci.2023.108010`<br>
+```text
+$biopaperviz
+10.1016/j.isci.2023.108010
+Draw the methods in a Nature Reviews–inspired style.
+```
+
+For a closer match to the example, add the following instructions.
+
 > Draw a three-panel methods figure covering vessel isolation, endfoot purification and proteomics. Distinguish the material retained on the mesh from the flow-through. Label the three samples analyzed by mass spectrometry in English using Helvetica.
 
 ## Install
@@ -28,12 +35,12 @@ Takeshi Kameyama, Muneaki Miyata, Hajime Shiotani, Jun Adachi, Soichiro Kakuta, 
 BioPaperViz is a set of instructions for a skill-compatible assistant. It runs through the host's tools. No package installation or API key is required by the skill itself.
 
 1. [Download the repository](https://github.com/kameluke/BioPaperViz/archive/refs/heads/main.zip) and extract it.
-2. Review [the skill folder](skills/paper-viz). In a Codex project, copy the entire `paper-viz` folder to `.agents/skills/paper-viz`. For personal use across projects, use `~/.agents/skills/paper-viz`. Keep the folder name, including its hyphen.
-3. Start a new conversation and invoke `$paper-viz`. If your client supports skill uploads, import the skill folder in the format it requests. Otherwise, attach `SKILL.md` and ask the assistant to follow it for that conversation.
+2. Review [the skill folder](skills/biopaperviz). In a Codex project, copy the entire `biopaperviz` folder to `.agents/skills/biopaperviz`. For personal use across projects, use `~/.agents/skills/biopaperviz`. Keep the folder name lowercase.
+3. Start a new conversation and invoke `$biopaperviz`. If your client supports skill uploads, import the skill folder in the format it requests. Otherwise, attach `SKILL.md` and ask the assistant to follow it for that conversation.
 
 ## Usage
 
-Invoke `$paper-viz` with the paper identifier or attachment. Specify the intended audience, figure type, key comparison, label language and output formats.
+Invoke `$biopaperviz` with the paper identifier or attachment. Specify the intended audience, figure type, key comparison, label language and output formats.
 
 ## What to expect
 
