@@ -51,3 +51,9 @@ Invoke `$biopaperviz` with the paper identifier or attachment. Specify the inten
 ## Acknowledgements
 
 Inspired by the planning and visual review workflow of [PaperVizAgent (PaperBanana)](https://github.com/google-research/papervizagent). BioPaperViz is independently written for life-science illustration. It includes no upstream code, model weights or datasets and has no affiliation with Google Research or any journal.
+
+## Support BioPaperViz
+
+If BioPaperViz helped you explain your research, you can support its development with a coffee.
+
+[![Ko-fi](assets/ko-fi.svg)](https://ko-fi.com/R5R01LNAG4)  [![Buy Me a Coffee](assets/buy-me-a-coffee.svg)](https://www.buymeacoffee.com/takeshikamel)

@@ -49,3 +49,9 @@ MethodsをNature Reviews風に描いて。
 ## 謝辞
 
 [PaperVizAgent（PaperBanana）](https://github.com/google-research/papervizagent) の構成設計と画像評価の考え方を参考に、生命科学向けの手順を独自に作成しました。公式コードやデータセットは含みません。Google Researchや学術誌との提携関係はありません。
+
+## BioPaperVizの開発を応援する
+
+BioPaperVizが研究発表や論文の図づくりに役立ったら、コーヒー1杯分のご支援をいただけるとうれしいです。
+
+[![Ko-fi](assets/ko-fi.svg)](https://ko-fi.com/R5R01LNAG4)  [![Buy Me a Coffee](assets/buy-me-a-coffee.svg)](https://www.buymeacoffee.com/takeshikamel)
